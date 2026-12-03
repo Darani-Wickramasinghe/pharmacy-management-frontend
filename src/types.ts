@@ -21,7 +21,6 @@ export interface Medicine {
   category?: MedicineCategory | null
   medicineName: string
   genericName: string
-  barcode: string
   unit: string
   reorderLevel: number
   status: string
@@ -31,7 +30,6 @@ export interface MedicineInput {
   category?: { categoryId: string } | null
   medicineName: string
   genericName: string
-  barcode: string
   unit: string
   reorderLevel: number
   status: string
@@ -41,7 +39,6 @@ export interface MedicineSearchResult {
   medicineId: string
   medicineName: string
   genericName: string
-  barcode: string
   unit: string
   status: string
   availableQuantity: number
